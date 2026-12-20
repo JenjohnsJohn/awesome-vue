@@ -1,0 +1,18 @@
+[
+  {
+    "name": "vuejs.org/guide/introduction.html",
+    "url": "https://vuejs.org/guide/introduction.html"
+  },
+  {
+    "name": "router.vuejs.org",
+    "url": "https://router.vuejs.org/"
+  },
+  {
+    "name": "pinia.vuejs.org",
+    "url": "https://pinia.vuejs.org/"
+  },
+  {
+    "name": "test-utils.vuejs.org",
+    "url": "https://test-utils.vuejs.org/"
+  }
+]
